@@ -1,0 +1,18 @@
+Version 1.2 (12/04/2024)
+Se controla que no se puedan generar documentos de tipo diferente VENTA/DEVOLUCION en la misma transaccion
+Se incorpora despligue del nombre del producto en las lineas de detalle
+Validacion de tipos de documentos 8 digitos DNI, 11digitos RUC, si tiene letras pasaporte
+
+
+Version 1.3 (29/05/2024)
+Se agrega numero de serie configurable mediante webclient customization
+Se elimina Letra de las series manuales.
+Se agrega mensaje de alerta cuando el tipo de documento sea manual
+
+Version 1.4 (03/06/2024)
+Se agrega campo DNI para el ingreso de impleados
+Se agrega filtro por DNI para buscar empleados
+Se agrega el DNI en el listado de empleaos.
+
+
+
